@@ -1,0 +1,315 @@
+{
+  "header": {
+    "forward": "forward",
+    "globalMarkets": "globale märkte",
+    "earlyTradeNetwork": "Frühes Handelsnetzwerk",
+    "trustAlgorithm": "Vertrauensalgorithmus",
+    "howItWorks": "So funktioniert es",
+    "escrow": "Treuhand",
+    "pricing": "Preise"
+  },
+  "hero": {
+    "prelaunch": "VOR DEM START ZUGANG",
+    "deterministic": "Deterministische",
+    "mainTitle": "Die Vertrauensinfrastruktur für den Welthandel",
+    "description1": "Forward Global Markets führt eine strukturierte Vertrauensinfrastruktur für den Welthandel ein, die eine proprietäre Vertrauensverifizierungsmatrix mit meilensteingesteuerten Vertragsarchitekturen kombiniert, um Transaktionen von der Handelsabwicklung bis zur Handelserfüllung zu schützen.",
+    "description2": "Die Plattform ermöglicht es Käufern und Lieferanten, in einem transparenten Rahmen zu operieren, in dem Geschäftspartner bewertet, Verpflichtungen klar definiert und Transaktionen mit größerer Gewissheit abgewickelt werden können.",
+    "description3": "Die Vertrauensarchitektur der Plattform generiert auch strukturierte Signale bezüglich Betriebstreuhand, Handelsfinanzierungsbereitschaft und Handelsversicherungsbereitschaft, die den Teilnehmern helfen, die Glaubwürdigkeit und das Risikoprofil von Handelsbeziehungen besser zu verstehen.",
+    "secureEarlyAccess": "Sichern Sie sich frühen Zugang",
+    "limitedAccess": "Die Teilnahme am frühen Zugang ist während der Vorstartphase begrenzt.",
+    "registrationOrder": "Anmeldungen werden in der Reihenfolge ihres Eingangs priorisiert.",
+    "joinNetwork": "Treten Sie dem Gründungs-Handelskorridor-Netzwerk vor dem Start bei und sichern Sie sich priorisiertes Onboarding im frühen Netzwerk.",
+    "successMessage": "Sie sind auf der Liste. Wir werden uns in Kürze mit Ihnen in Verbindung setzen."
+  },
+  "earlyAccess": {
+    "title": "Werden Sie ein",
+    "titleHighlight": "Gründungs-Handelskorridor",
+    "titleEnd": "Mitglied",
+    "description": "Forward Global Markets führt derzeit eine begrenzte Anzahl von Organisationen vor dem Start der Plattform ein. Unternehmen, die sich in dieser Phase anmelden, treten dem Gründungs-Handelskorridor-Netzwerk bei und erhalten frühen Zugang und eine frühe Positionierung im Ökosystem, während sich globale Handelskorridore ausbauen.",
+    "benefits": "Die Teilnehmer des frühen Zugangs erhalten",
+    "requestEarlyAccess": "Fordern Sie frühen Zugang an",
+    "advantages": [
+      {
+        "title": "Priorisiertes Onboarding",
+        "desc": "Frühe Mitglieder gehören zu den ersten Organisationen, die verifiziert und aktiviert werden, wenn die Plattform startet."
+      },
+      {
+        "title": "Verbesserte Sichtbarkeit",
+        "desc": "Frühe Käufer und Lieferanten erhalten eine stärkere Positionierung innerhalb des Handelsnetzwerks, wenn neue Teilnehmer beitreten."
+      },
+      {
+        "title": "Bevorzugte Vermittlung",
+        "desc": "Frühe Teilnehmer werden während der anfänglichen Käufer-Lieferanten-Erkennungsprozesse priorisiert."
+      },
+      {
+        "title": "Früher Zugang zu Handelsmöglichkeiten",
+        "desc": "Gründungsmitglieder sind die ersten, die neue Handelsbeziehungen erkunden, wenn sich Korridore ausbauen."
+      },
+      {
+        "title": "Beeinflussen Sie die Plattformentwicklung",
+        "desc": "Frühe Teilnehmer können Rückmeldungen geben, die die Entwicklung zukünftiger Plattformfunktionen beeinflussen."
+      }
+    ]
+  },
+  "participation": {
+    "title": "Wachsende",
+    "titleHighlight": "globale Teilnahme",
+    "description1": "Das frühe Netzwerk von Forward Global Markets zieht bereits Organisationen aus mehreren Regionen und Branchen an.",
+    "description2": "Treten Sie dem wachsenden Netzwerk bei, das sich auf den Betrieb in einer strukturierten Vertrauensumgebung für den internationalen Handel vorbereitet.",
+    "companiesRegistered": "Registrierte Unternehmen",
+    "countriesRepresented": "Vertretene Länder",
+    "tradeSectors": "Handelsbranche"
+  },
+  "howItWorks": {
+    "title": "Strukturierte",
+    "titleHighlight": "Vertrauensumgebung",
+    "subtitle": "Der internationale Handel neu erfunden",
+    "intro": "Forward Global Markets bietet eine strukturierte Umgebung, in der verifizierte Organisationen Partner identifizieren, vertragliche Verpflichtungen eingehen und internationale Transaktionen in einem transparenten Rahmen abwickeln können.",
+    "pillars": [
+      {
+        "title": "Verifizierte Teilnehmer",
+        "paragraphs": [
+          "Unternehmen, die in das Netzwerk eintreten, durchlaufen strukturierte Verifizierungsprozesse, die die organisatorische Legitimität und operative Glaubwürdigkeit bewerten.",
+          "Dies trägt dazu bei, dass die Teilnehmer im Handelskorridor die Grundnormen für Vertrauen und Rechenschaftspflicht erfüllen."
+        ]
+      },
+      {
+        "title": "Strukturierte Vertragsarchitektur",
+        "paragraphs": [
+          "Transaktionen werden durch meilensteingesteuerte Vertragsrahmen geregelt, die Verpflichtungen, Lieferbedingungen und Leistungsauslöser klar definieren.",
+          "Diese Struktur stellt sicher, dass Vereinbarungen einem transparenten und rechenschaftspflichtigen Ausführungsprozess folgen."
+        ]
+      },
+      {
+        "title": "Sichere Transaktionsabwicklung",
+        "paragraphs": [
+          "Forward Global Markets unterstützt treuhänderische Zahlungsstrukturen, die darauf abzielen, die finanzielle Abwicklung mit Meilensteinen der Handelserfüllung auszurichten.",
+          "Dieser Ansatz trägt dazu bei, sowohl Käufer als auch Lieferanten zu schützen und das Transaktionsrisiko zu verringern."
+        ]
+      }
+    ]
+  },
+  "trustIntelligence": {
+    "title": "Strukturierte",
+    "titleHighlight": "Vertrauensintelligenz",
+    "intro": "Forward Global Markets bewertet Geschäftspartner durch ein mehrschichtiges Vertrauensframework, das auf einem breiten Spektrum von Finanz-, Verhaltens-, Betriebs- und Compliance-Signalen basiert.",
+    "description1": "Diese Signale kombinieren sich zu strukturierten Vertrauensprofilen, die sich dynamisch entwickeln, wenn sich Handelsaktivitäten und Verhalten im Laufe der Zeit entwickeln.",
+    "description2": "Diese Intelligenzschicht ermöglicht es Organisationen, Geschäftspartner vor dem Abschluss von Handelsverträgen effektiver zu bewerten."
+  },
+  "tradeReadiness": {
+    "title": "Bewertung der operativen Glaubwürdigkeit und",
+    "titleHighlight": "Handelsbereitschaft",
+    "intro": "Die Vertrauensarchitektur von Forward Global Markets ist nicht nur dazu konzipiert, die Glaubwürdigkeit der Geschäftspartner zu bewerten, sondern auch strukturierte Signale zur Unterstützung einer umfasseren Handel-Risikobewertung zu generieren.",
+    "description": "Diese Signale tragen zu drei Schlüssel-Bereitschaftsindikatoren bei:",
+    "indicators": [
+      {
+        "title": "Betriebliche Vertrauensnote",
+        "desc": "Eine Bewertung der organisatorischen Glaubwürdigkeit und Betriebszuverlässigkeit basierend auf Verifizierungssignalen, Handelsverhaltensindikatoren und Transparenz der Betriebsinformationen."
+      },
+      {
+        "title": "Handelsfinanzierungsbereitschaft",
+        "desc": "Strukturierte Intelligenz zur Bestimmung, ob eine Handelsbeziehung die Kriterien erfüllen könnte, die normalerweise von Handelsfinanzierungsanbietern berücksichtigt werden."
+      },
+      {
+        "title": "Handelsversicherungsbereitschaft",
+        "desc": "Signale zur Unterstützung der Bewertung von Risiken im Zusammenhang mit Exportkreditversicherung und anderen Formen des Handelrisikoschutzes."
+      }
+    ],
+    "conclusion": "Zusammen bieten diese Indikatoren einen besseren Überblick über die Glaubwürdigkeit und das Risikoprofil von Handelsbeziehungen."
+  },
+  "riskSignals": {
+    "title": "Entworfen zum Sichtbarmachen",
+    "titleHighlight": "hoher Handelrisiksignale",
+    "intro": "Internationale Handelsumgebungen können komplexe Eigentumsstrukturen, Dokumentationsinkonsistenzen und logistische Anomalien beinhalten.",
+    "description1": "Die Vertrauensarchitektur von Forward Global Markets analysiert Signale, die mit erhöhtem Handelsrisiko verbunden sind, und hebt Muster hervor, die möglicherweise einer weiteren Überprüfung bedürfen.",
+    "description2": "Beispiele für Indikatoren, die möglicherweise angezeigt werden, sind:",
+    "indicators": [
+      "Exposition gegenüber sanktionierten Unternehmen oder eingeschränkten Gerichtsbarkeiten",
+      "Komplexe oder undurchsichtige Unternehmenseigentumsstrukturen",
+      "Inkonsistenzen in Handelsdokumenten",
+      "Unregelmäßige Logistik- oder Lageransprüche",
+      "Handelsmuster, die mit erhöhtem geopolitischem Risiko verbunden sind"
+    ],
+    "conclusion": "Diese Signale helfen Teilnehmern, potenzielle Bedenken zu identifizieren, bevor Transaktionen fortschreiten."
+  },
+  "escrow": {
+    "title": "Treuhänderisch unterstützte",
+    "titleHighlight": "Vertragserfüllung",
+    "intro": "Forward Global Markets führt treuhänderisch unterstützte Transaktionsstrukturen ein, die sowohl Käufer als auch Lieferanten beim internationalen Handel schützen sollen.",
+    "description1": "Anstatt auf informelle Zahlungsvereinbarungen oder riskante Vorauszahlungen zu verlassen, können Transaktionen um klar definierte Vertagsmeilensteine strukturiert werden.",
+    "items": [
+      {
+        "title": "Strukturierte Abwicklung",
+        "desc": "Verträge definieren Verpflichtungen, Liefererwartungen und Zahlungsauslöser."
+      },
+      {
+        "title": "Zahlungsschutz",
+        "desc": "Gelder werden gehalten, bis vertragliche Bedingungen erfüllt sind."
+      },
+      {
+        "title": "Erfüllungsgarantie",
+        "desc": "Die Struktur trägt dazu bei, die Anreize zwischen Handelspartnern auszurichten."
+      }
+    ]
+  },
+  "tradeFinance": {
+    "title": "Handelsfinanzierung &",
+    "titleHighlight": "Versicherungspartner",
+    "subtitle": "Ermöglichung des Zugangs zu Handelsfinanzierungs- und Versicherungspartnern",
+    "intro": "Forward Global Markets ist keine Finanzinstitution. Stattdessen schafft die Plattform eine strukturierte Vertrauensumgebung, die die Zusammenarbeit mit beteiligten Handelsfinanzierungsanbietern und Handelsversicherungspartnern unterstützen kann.",
+    "description1": "Durch die Generierung strukturierter Vertrauensintelligenz und Bereitschaftsindikatoren ermöglicht die Plattform Finanzinstitutionen und Versicherern, Handelsbeziehungen in einer transparenteren Datenumgebung zu überprüfen.",
+    "description2": "Dies hilft Unternehmen",
+    "description2Highlight": "besser positioniert für Handelsfinanzierungs- und Versicherungsüberlegungen zu werden",
+    "description2End": "bei Betrieb im Vertrauensframework von Forward Global Markets."
+  },
+  "tradeCorridor": {
+    "title": "Handelskorridor",
+    "titleHighlight": "Mitgliedschaft",
+    "subtitle": "Mitgliedschaftsstufen des Handelskorridors",
+    "description1": "Forward Global Markets bietet flexible Partizipationsebenen, die Organisationen in verschiedenen Phasen der internationalen Handelsaktivität unterstützen sollen.",
+    "description2": "Unternehmen können über offenen Netzwerkzugang teilnehmen oder sich für größere Sichtbarkeit, Intelligenz und operative Unterstützung aktualisieren:",
+    "description2Highlight": "Sichtbarkeit, Intelligenz und operative Unterstützung.",
+    "description3": "Transaktionsprovisionen gelten für abgeschlossene Trades auf allen Mitgliedschaftsstufen."
+  },
+  "pricing": {
+    "title": "Forward",
+    "titleHighlight": "Abonnement-Stufen",
+    "description": "Wählen Sie die richtige Zugriffsstufe und Überprüfung für Ihre Handelsanforderungen. Von grundlegendem Markteintritt bis zu Sicherheit auf Unternehmensebene.",
+    "freeAccess": {
+      "name": "Kostenlos Zugang",
+      "subtitle": "Grundlegende Handelsfunktionen",
+      "price": "$0",
+      "period": "/Monat",
+      "features": [
+        "Handelszugang (Liste & Durchsuchen)",
+        "Grundlegende Nachrichten",
+        "Standard-Suchsichtbarkeit",
+        "Treuhänder-Zahlungsdienste",
+        "Grundlegende Lieferantenverifizierung",
+        "Standard-Verhandlungsvorlagen"
+      ],
+      "button": "Zugang beantragen"
+    },
+    "tradePlus": {
+      "name": "Trade+",
+      "subtitle": "Verbesserte Sichtbarkeit und Werkzeuge",
+      "price": "$49",
+      "period": "/Monat",
+      "features": [
+        "Alles in der kostenlosen Version, plus:",
+        "Verbesserte Suchsichtbarkeit",
+        "Basis-Kontraktgenerator",
+        "Leichte Vermittlung (grundlegende Übereinstimmungen)",
+        "Standard-Exposition in Newslettern",
+        "Pay-per-use Audits & Testing"
+      ],
+      "button": "Zugang beantragen"
+    },
+    "tradePro": {
+      "name": "TradePro",
+      "subtitle": "Fortgeschrittene Compliance & Matching",
+      "price": "$199",
+      "period": "/Monat",
+      "badge": "EMPFOHLEN",
+      "features": [
+        "Alles in Trade+, plus:",
+        "Premium-hervorgehobene Sichtbarkeit",
+        "Prioritätsunterstützung",
+        "Fortgeschrittenes Matching (Multi-Käufer)",
+        "Vollständiger Compliance-Zugang",
+        "KI-unterstützte Multi-Angebots-Tools",
+        "Risiko- und Leistungsanalyse"
+      ],
+      "button": "Zugang beantragen"
+    },
+    "enterprise": {
+      "name": "Unternehmens-",
+      "subtitle": "TradeSecure",
+      "price": "$499",
+      "period": "/Monat",
+      "features": [
+        "Alles in Pro, plus:",
+        "Premium + Hervorgehobene Sichtbarkeit",
+        "Juristische Hotline (direkter Zugang)",
+        "Enterprise gepflegte Einführungen",
+        "Fortgeschrittene Unternehmensausschreibungsunterstützung",
+        "Benutzerdefinierte Berichterstattung + API",
+        "Persönlicher Account Manager"
+      ],
+      "button": "Zugang beantragen"
+    }
+  },
+  "forParticipants": {
+    "title": "Entwickelt für Organisationen",
+    "titleHighlight": "internationaler Handel",
+    "description": "Forward Global Markets verbindet Teilnehmer, die globale Lieferketten bedienen.",
+    "subtitle": "Typische Teilnehmer sind:",
+    "types": [
+      "Exporteure und Hersteller",
+      "Importeure und Beschaffungsteams",
+      "Rohstoffhändler",
+      "Handelsmakler und Vermittler",
+      "Logistik- und Lieferkettendienstleister",
+      "Handelsfinanzinstitutionen",
+      "Staatliche Handelsorganisationen"
+    ]
+  },
+  "trustInfrastructure": {
+    "title": "Eine neue Vertrauensschicht für",
+    "titleHighlight": "internationaler Handel",
+    "description1": "Internationale Handelsmöglichkeiten sind oft nicht durch Angebot oder Nachfrage begrenzt, sondern durch Unsicherheit zwischen Handelspartnern.",
+    "description2": "Forward Global Markets führt eine strukturierte Vertrauensinfrastruktur ein, die Transparenz und Rechenschaftspflicht in grenzüberschreitende Geschäftsbeziehungen bringt.",
+    "description3": "Durch eine proprietäre Verifizierungsmatrix und strukturierte Vertragsarchitektur ermöglicht die Plattform Organisationen, Geschäftspartner zu bewerten, Verpflichtungen zu definieren und Transaktionen in einer zuverlässigeren Betriebsumgebung abzuwickeln.",
+    "description4": "Durch die Umwandlung fragmentierter Vertrauenssignale in strukturierte Intelligenz hilft Forward Global Markets Unternehmen, Unsicherheit bei der Einführung internationaler Handelsbeziehungen zu verringern.",
+    "description5": "Die Vertrauensmethodik ist proprietär."
+  },
+  "modal": {
+    "title": "Frühen Zugang beantragen",
+    "subtitle": "Treten Sie dem Gründungs-Handelskorridor-Netzwerk bei",
+    "successTitle": "Sie sind auf der Liste",
+    "successMessage": "Wir werden uns bald mit den nächsten Schritten mit Ihnen in Verbindung setzen.",
+    "close": "Schließen",
+    "name": "Name",
+    "email": "E-Mail",
+    "company": "Unternehmen",
+    "country": "Land",
+    "businessType": "Art des Unternehmens",
+    "selectRole": "Rolle auswählen...",
+    "roles": [
+      "Exporteur",
+      "Importeur",
+      "Makler",
+      "Logistikdienstleister",
+      "Finanzinstitution",
+      "Investor",
+      "Regierungsbehörde für Handel"
+    ],
+    "tradeSector": "Primärer Handelssektor (Optional)",
+    "tradeSectorPlaceholder": "z.B. Landwirtschaft, Technologie",
+    "submit": "Zugang beantragen",
+    "submitting": "Wird eingereicht..."
+  },
+  "cta": {
+    "title": "Treten Sie Forward Global Markets bei",
+    "titleHighlight": "Frühes Zugriffsnetzwerk",
+    "description1": "Forward Global Markets baut die",
+    "description1Highlight": "Vertrauensinfrastruktur für eine neue Generation des Welthandels.",
+    "description2": "Unternehmen, die sich in der Vorstartphase anmelden, werden zu",
+    "description2Highlight": "Gründungsmitgliedern des Handelskorridor-Netzwerks",
+    "description2End": "mit priorisiertem Onboarding und früher Positionierung im Platform-Ökosystem.",
+    "secureEarlyAccess": "Sichern Sie sich frühen Zugang",
+    "limitedAccess": "Die Teilnahme am frühen Zugang ist während der Vorstartphase begrenzt."
+  },
+  "footer": {
+    "forwardBrand": "forward",
+    "globalMarkets": "globale märkte",
+    "description1": "Die Vertrauensinfrastruktur für den Welthandel",
+    "description2": "Verbindung verifikter Organisationen über internationale Handelskorridore.",
+    "resources": "Ressourcen",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "copyright": "© {year} Forward Global Markets. Alle Rechte vorbehalten."
+  },
+  "words": ["Vertrauen", "Wahrheit", "Gewissheit", "Zuverlässigkeit", "Klarheit"]
+}

@@ -1,0 +1,315 @@
+{
+  "header": {
+    "forward": "forward",
+    "globalMarkets": "global markets",
+    "earlyTradeNetwork": "Early Trade Network",
+    "trustAlgorithm": "Trust Algorithm",
+    "howItWorks": "How It Works",
+    "escrow": "Escrow",
+    "pricing": "Pricing"
+  },
+  "hero": {
+    "prelaunch": "PRE-LAUNCH ACCESS",
+    "deterministic": "Deterministic",
+    "mainTitle": "The Trust Infrastructure for Global Trade",
+    "description1": "Forward Global Markets introduces a structured trust infrastructure for global trade, combining a proprietary trust verification matrix with milestone-driven contract architecture designed to protect and secure transactions from trade execution through to trade fulfilment.",
+    "description2": "The platform enables buyers and suppliers to operate within a transparent framework where counterparties can be assessed, obligations clearly defined, and transactions executed with greater certainty.",
+    "description3": "The platform's trust architecture also generates structured signals relating to operational trust, trade finance readiness, and trade insurance readiness, helping participants better understand the credibility and risk profile of trading relationships.",
+    "secureEarlyAccess": "Secure Early Access",
+    "limitedAccess": "Early access participation is limited during the pre-launch phase.",
+    "registrationOrder": "Registrations are prioritised in the order received.",
+    "joinNetwork": "Join the Founding Trade Corridor Network before launch and secure priority onboarding within the early network.",
+    "successMessage": "You're on the list. We'll be in touch."
+  },
+  "earlyAccess": {
+    "title": "Become a",
+    "titleHighlight": "Founding Trade Corridor",
+    "titleEnd": "Member",
+    "description": "Forward Global Markets is currently onboarding a limited number of organisations ahead of the platform launch. Businesses registering during this phase will join the Founding Trade Corridor Network, gaining priority access and early positioning within the ecosystem as global trade corridors expand.",
+    "benefits": "Early access participants receive",
+    "requestEarlyAccess": "Request Early Access",
+    "advantages": [
+      {
+        "title": "Priority onboarding",
+        "desc": "Early members will be among the first organisations verified and activated when the platform launches."
+      },
+      {
+        "title": "Enhanced visibility",
+        "desc": "Early buyers and suppliers gain stronger positioning within the trade network as new participants join."
+      },
+      {
+        "title": "Preferred matchmaking",
+        "desc": "Early participants will be prioritised during the initial buyer–supplier discovery processes."
+      },
+      {
+        "title": "Early access to trade opportunities",
+        "desc": "Founding members will be first to explore new trading relationships as corridors expand."
+      },
+      {
+        "title": "Influence platform development",
+        "desc": "Early participants may provide feedback helping shape future platform capabilities."
+      }
+    ]
+  },
+  "participation": {
+    "title": "Growing",
+    "titleHighlight": "Global Participation",
+    "description1": "The Forward Global Markets early network is already attracting organisations across multiple regions and sectors.",
+    "description2": "Join the growing network preparing to operate within a structured trust environment for international trade.",
+    "companiesRegistered": "Companies Registered",
+    "countriesRepresented": "Countries Represented",
+    "tradeSectors": "Trade Sectors"
+  },
+  "howItWorks": {
+    "title": "Structured",
+    "titleHighlight": "trust environment",
+    "subtitle": "International Trade Reimagined",
+    "intro": "Forward Global Markets provides a structured environment where verified organisations can identify partners, establish contractual obligations, and execute international transactions within a transparent framework.",
+    "pillars": [
+      {
+        "title": "Verified participants",
+        "paragraphs": [
+          "Businesses entering the network undergo structured verification processes designed to assess organisational legitimacy and operational credibility.",
+          "This helps ensure participants within the trade corridor meet baseline standards of trust and accountability."
+        ]
+      },
+      {
+        "title": "Structured contract architecture",
+        "paragraphs": [
+          "Transactions are governed through milestone-driven contractual frameworks that clearly define obligations, delivery conditions, and performance triggers.",
+          "This structure ensures agreements follow a transparent and accountable execution process."
+        ]
+      },
+      {
+        "title": "Secure transaction execution",
+        "paragraphs": [
+          "Forward Global Markets supports escrow-based payment structures designed to align financial settlement with contractual fulfilment milestones.",
+          "This approach helps protect both buyers and suppliers while reducing transaction risk."
+        ]
+      }
+    ]
+  },
+  "trustIntelligence": {
+    "title": "Structured",
+    "titleHighlight": "trust intelligence",
+    "intro": "Forward Global Markets evaluates counterparties through a multi-layer trust framework drawing from a wide spectrum of financial, behavioural, operational, and compliance signals.",
+    "description1": "These signals combine to generate structured trust profiles that evolve dynamically as trading activity and behaviour develop over time.",
+    "description2": "This intelligence layer enables organisations to assess counterparties more effectively before entering commercial agreements."
+  },
+  "tradeReadiness": {
+    "title": "Assessing operational credibility and",
+    "titleHighlight": "trade readiness",
+    "intro": "The Forward Global Markets trust architecture is designed not only to evaluate counterparty credibility, but also to generate structured signals supporting broader trade risk evaluation.",
+    "description": "These signals contribute to three key readiness indicators:",
+    "indicators": [
+      {
+        "title": "Operational Trust Score",
+        "desc": "An assessment of organisational credibility and operational reliability derived from verification signals, trading behaviour indicators, and transparency of operational information."
+      },
+      {
+        "title": "Trade Finance Readiness",
+        "desc": "Structured intelligence designed to help determine whether a trading relationship may meet the types of criteria commonly considered by trade finance providers."
+      },
+      {
+        "title": "Trade Insurance Readiness",
+        "desc": "Signals designed to support evaluation of risks associated with export credit insurance and other forms of trade risk coverage."
+      }
+    ],
+    "conclusion": "Together these indicators provide a clearer view of the credibility and risk profile of trading relationships."
+  },
+  "riskSignals": {
+    "title": "Designed to surface",
+    "titleHighlight": "high-risk trade signals",
+    "intro": "International trade environments can involve complex ownership structures, documentation inconsistencies, and logistical irregularities.",
+    "description1": "The Forward Global Markets trust architecture analyses signals associated with elevated trade risk and highlights patterns that may require further verification.",
+    "description2": "Examples of indicators that may be surfaced include:",
+    "indicators": [
+      "Exposure to sanctioned entities or restricted jurisdictions",
+      "Complex or opaque corporate ownership structures",
+      "Inconsistencies in trade documentation",
+      "Irregular logistics or warehousing claims",
+      "Trading patterns associated with elevated geopolitical risk"
+    ],
+    "conclusion": "These signals help participants identify potential concerns before transactions progress."
+  },
+  "escrow": {
+    "title": "Escrow-supported",
+    "titleHighlight": "contract fulfilment",
+    "intro": "Forward Global Markets introduces escrow-supported transaction structures designed to protect both buyers and suppliers during international trade.",
+    "description1": "Instead of relying on informal payment arrangements or high-risk upfront transfers, transactions can be structured around clearly defined contractual milestones.",
+    "items": [
+      {
+        "title": "Structured execution",
+        "desc": "Contracts define obligations, delivery expectations, and payment triggers."
+      },
+      {
+        "title": "Payment protection",
+        "desc": "Funds are held until contractual conditions are satisfied."
+      },
+      {
+        "title": "Fulfilment assurance",
+        "desc": "The structure helps align incentives between trading partners."
+      }
+    ]
+  },
+  "tradeFinance": {
+    "title": "Trade finance &",
+    "titleHighlight": "insurance partners",
+    "subtitle": "Enabling access to trade finance and insurance partners",
+    "intro": "Forward Global Markets is not a financial institution. Instead, the platform creates a structured trust environment that can support engagement with participating trade finance providers and trade insurance partners.",
+    "description1": "By generating structured trust intelligence and readiness indicators, the platform enables financial institutions and insurers to review trading relationships within a more transparent data environment.",
+    "description2": "This helps businesses",
+    "description2Highlight": "become better positioned for trade finance and insurance consideration",
+    "description2End": "when operating within the Forward Global Markets trust framework."
+  },
+  "tradeCorridor": {
+    "title": "Trade Corridor",
+    "titleHighlight": "Membership",
+    "subtitle": "Trade Corridor Membership Levels",
+    "description1": "Forward Global Markets offers flexible participation levels designed to support organisations at different stages of international trade activity.",
+    "description2": "Businesses can participate through open network access or upgrade for greater",
+    "description2Highlight": "visibility, intelligence, and operational support.",
+    "description3": "Transaction commissions apply to completed trades across all membership levels."
+  },
+  "pricing": {
+    "title": "Forward",
+    "titleHighlight": "Subscription Tiers",
+    "description": "Choose the right level of access and verification for your trade needs. From basic market entry to enterprise-grade security.",
+    "freeAccess": {
+      "name": "Free Access",
+      "subtitle": "Essential trade features",
+      "price": "$0",
+      "period": "/mo",
+      "features": [
+        "Trade Access (list & browse)",
+        "Basic messaging",
+        "Standard search visibility",
+        "Escrow payment services",
+        "Basic supplier verification",
+        "Standard negotiation templates"
+      ],
+      "button": "Apply for Access"
+    },
+    "tradePlus": {
+      "name": "Trade+",
+      "subtitle": "Enhanced visibility & tools",
+      "price": "$49",
+      "period": "/mo",
+      "features": [
+        "Everything in Free, plus:",
+        "Boosted search visibility",
+        "Basic contract generator",
+        "Lite matchmaking (basic matches)",
+        "Standard exposure in newsletters",
+        "Pay-per-use audits & testing"
+      ],
+      "button": "Apply for Access"
+    },
+    "tradePro": {
+      "name": "TradePro",
+      "subtitle": "Advanced compliance & matching",
+      "price": "$199",
+      "period": "/mo",
+      "badge": "RECOMMENDED",
+      "features": [
+        "Everything in Trade+, plus:",
+        "Premium highlighted visibility",
+        "Priority support",
+        "Advanced matchmaking (multi-buyer)",
+        "Full compliance access",
+        "AI-assisted multi-offer tools",
+        "Risk & performance analytics"
+      ],
+      "button": "Apply for Access"
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "subtitle": "TradeSecure",
+      "price": "$499",
+      "period": "/mo",
+      "features": [
+        "Everything in Pro, plus:",
+        "Premium + Featured visibility",
+        "Legal hotline (direct access)",
+        "Enterprise curated introductions",
+        "Advanced enterprise tender support",
+        "Custom reporting + API",
+        "Dedicated account manager"
+      ],
+      "button": "Apply for Access"
+    }
+  },
+  "cta": {
+    "title": "Join the Forward Global Markets",
+    "titleHighlight": "Early Access Network",
+    "description1": "Forward Global Markets is building the",
+    "description1Highlight": "trust infrastructure for a new generation of global trade.",
+    "description2": "Businesses joining during the pre-launch phase will become",
+    "description2Highlight": "Founding Members of the Trade Corridor Network",
+    "description2End": "receiving priority onboarding and early positioning within the platform ecosystem.",
+    "secureEarlyAccess": "Secure Early Access",
+    "limitedAccess": "Early access participation is limited during the pre-launch phase."
+  },
+  "forParticipants": {
+    "title": "Designed for organisations involved in",
+    "titleHighlight": "international trade",
+    "description": "Forward Global Markets connects participants operating across global supply chains.",
+    "subtitle": "Typical participants include:",
+    "types": [
+      "Exporters and manufacturers",
+      "Importers and procurement teams",
+      "Commodity traders",
+      "Trade brokers and intermediaries",
+      "Logistics and supply chain providers",
+      "Trade finance institutions",
+      "Government trade organisations"
+    ]
+  },
+  "trustInfrastructure": {
+    "title": "A new trust layer for",
+    "titleHighlight": "international trade",
+    "description1": "Global trade opportunities are often limited not by supply or demand, but by uncertainty between counterparties.",
+    "description2": "Forward Global Markets introduces a structured trust infrastructure designed to bring transparency and accountability to cross-border commercial relationships.",
+    "description3": "Through a proprietary verification matrix and structured contractual architecture, the platform enables organisations to evaluate counterparties, define obligations, and execute transactions within a more reliable operating environment.",
+    "description4": "By transforming fragmented trust signals into structured intelligence, Forward Global Markets helps businesses reduce uncertainty when entering international trade relationships.",
+    "description5": "The trust methodology is proprietary."
+  },
+  "modal": {
+    "title": "Request Early Access",
+    "subtitle": "Join the Founding Trade Corridor Network",
+    "successTitle": "You're on the list",
+    "successMessage": "We'll be in touch soon with next steps.",
+    "close": "Close",
+    "name": "Name",
+    "email": "Email",
+    "company": "Company",
+    "country": "Country",
+    "businessType": "Type of Business",
+    "selectRole": "Select role...",
+    "roles": [
+      "Exporter",
+      "Importer",
+      "Broker",
+      "Logistics Provider",
+      "Financial Institution",
+      "Investor",
+      "Government Trade Agency"
+    ],
+    "tradeSector": "Primary Trade Sector (Optional)",
+    "tradeSectorPlaceholder": "e.g., Agriculture, Technology",
+    "submit": "Request Access",
+    "submitting": "Submitting..."
+  },
+  "footer": {
+    "forwardBrand": "forward",
+    "globalMarkets": "global markets",
+    "description1": "The Trust Infrastructure for Global Trade",
+    "description2": "Connecting verified organisations across international trade corridors.",
+    "resources": "Resources",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "copyright": "© {year} Forward Global Markets. All rights reserved."
+  },
+  "words": ["trust", "truth", "certainty", "reliability", "clarity"]
+}

@@ -1,0 +1,313 @@
+{
+  "header": {
+    "forward": "forward",
+    "globalMarkets": "marchés mondiaux",
+    "earlyTradeNetwork": "Réseau commercial précoce",
+    "trustAlgorithm": "Algorithme de confiance",
+    "howItWorks": "Comment ça marche",
+    "escrow": "Tiers tenu en dépôt",
+    "pricing": "Tarification"
+  },
+  "hero": {
+    "prelaunch": "ACCÈS PRÉ-LANCEMENT",
+    "deterministic": "Déterministe",
+    "mainTitle": "L'infrastructure de confiance pour le commerce mondial",
+    "description1": "Forward Global Markets introduit une infrastructure de confiance structurée pour le commerce mondial, combinant une matrice de vérification de confiance propriétaire avec une architecture contractuelle pilotée par étapes, conçue pour protéger et sécuriser les transactions de l'exécution commerciale à l'exécution commerciale.",
+    "description2": "La plateforme permet aux acheteurs et aux fournisseurs d'opérer dans un cadre transparent où les contreparties peuvent être évaluées, les obligations clairement définies et les transactions exécutées avec plus de certitude.",
+    "description3": "L'architecture de confiance de la plateforme génère également des signaux structurés relatifs à la confiance opérationnelle, la préparation au financement commercial et la préparation à l'assurance crédit à l'exportation, aidant les participants à mieux comprendre la crédibilité et le profil de risque des relations commerciales.",
+    "secureEarlyAccess": "Sécuriser l'accès anticipé",
+    "limitedAccess": "La participation à l'accès anticipé est limitée pendant la phase de pré-lancement.",
+    "registrationOrder": "Les inscriptions sont priorisées dans l'ordre reçu.",
+    "joinNetwork": "Rejoignez le réseau du corridor commercial fondateur avant le lancement et garantissez l'intégration prioritaire au sein du réseau précoce.",
+    "successMessage": "Vous êtes sur la liste. Nous vous contacterons bientôt."
+  },
+  "earlyAccess": {
+    "title": "Devenez un membre du",
+    "titleHighlight": "corridor commercial fondateur",
+    "titleEnd": "",
+    "description": "Forward Global Markets intègre actuellement un nombre limité d'organisations avant le lancement de la plateforme. Les entreprises s'inscrivant au cours de cette phase rejoindront le réseau du corridor commercial fondateur, bénéficiant d'un accès prioritaire et d'un positionnement précoce au sein de l'écosystème à mesure que les corridors commerciaux mondiaux se développent.",
+    "benefits": "Les participants à l'accès anticipé reçoivent",
+    "requestEarlyAccess": "Demander l'accès anticipé",
+    "advantages": [
+      {
+        "title": "Intégration prioritaire",
+        "desc": "Les premiers membres figurent parmi les premières organisations vérifiées et activées au lancement de la plateforme."
+      },
+      {
+        "title": "Visibilité améliorée",
+        "desc": "Les premiers acheteurs et fournisseurs bénéficient d'un meilleur positionnement au sein du réseau commercial à mesure que de nouveaux participants rejoignent."
+      },
+      {
+        "title": "Mise en relation préférée",
+        "desc": "Les premiers participants seront priorisés lors des processus initiales de découverte acheteur–fournisseur."
+      },
+      {
+        "title": "Accès anticipé aux opportunités commerciales",
+        "desc": "Les membres fondateurs seront les premiers à explorer de nouvelles relations commerciales au fur et à mesure de l'expansion des corridors."
+      },
+      {
+        "title": "Influencer le développement de la plateforme",
+        "desc": "Les premiers participants peuvent fournir des commentaires aids à façonner les futures capacités de la plateforme."
+      }
+    ]
+  },
+  "participation": {
+    "title": "Participation mondiale",
+    "titleHighlight": "croissante",
+    "description1": "Le réseau précoce de Forward Global Markets attire déjà des organisations de plusieurs régions et secteurs.",
+    "description2": "Rejoignez le réseau croissant en se préparant à opérer dans un environnement de confiance structuré pour le commerce international.",
+    "companiesRegistered": "Entreprises inscrites",
+    "countriesRepresented": "Pays représentés",
+    "tradeSectors": "Secteurs commerciaux"
+  },
+  "howItWorks": {
+    "title": "Environnement de confiance",
+    "titleHighlight": "structuré",
+    "subtitle": "Le commerce international réinventé",
+    "intro": "Forward Global Markets fournit un environnement structuré où les organisations vérifiées peuvent identifier des partenaires, établir des obligations contractuelles et exécuter des transactions internationales dans un cadre transparent.",
+    "pillars": [
+      {
+        "title": "Participants vérifiés",
+        "paragraphs": [
+          "Les entreprises entrant dans le réseau subissent des processus de vérification structurés conçus pour évaluer la légitimité organisationnelle et la crédibilité opérationnelle.",
+          "Cela contribue à garantir que les participants au corridor commercial respectent les normes fondamentales de confiance et de responsabilité."
+        ]
+      },
+      {
+        "title": "Architecture contractuelle structurée",
+        "paragraphs": [
+          "Les transactions sont régies par des cadres contractuels pilotés par étapes qui définissent clairement les obligations, les conditions de livraison et les déclencheurs de performance.",
+          "Cette structure garantit que les accords suivent un processus d'exécution transparent et responsable."
+        ]
+      },
+      {
+        "title": "Exécution sécurisée de transactions",
+        "paragraphs": [
+          "Forward Global Markets prend en charge les structures de paiement en tiers tenu en dépôt conçues pour aligner le règlement financier aux étapes de l'exécution commerciale.",
+          "Cette approche aide à protéger les acheteurs et les fournisseurs tout en réduisant le risque de transaction."
+        ]
+      }
+    ]
+  },
+  "trustIntelligence": {
+    "title": "Intelligence de confiance",
+    "titleHighlight": "structurée",
+    "intro": "Forward Global Markets évalue les contreparties via un cadre de confiance multi-couches s'appuyant sur un large spectre de signaux financiers, comportementaux, opérationnels et de conformité.",
+    "description1": "Ces signaux se combinent pour générer des profils de confiance structurés qui évoluent dynamiquement à mesure que l'activité commerciale et le comportement se développent.",
+    "description2": "Cette couche d'intelligence permet aux organisations d'évaluer plus efficacement les contreparties avant de conclure des accords commerciaux."
+  },
+  "tradeReadiness": {
+    "title": "Évaluation de la crédibilité opérationnelle et de la",
+    "titleHighlight": "préparation au commerce",
+    "intro": "L'architecture de confiance de Forward Global Markets est conçue non seulement pour évaluer la crédibilité des contreparties, mais aussi générer des signaux structurés soutenant une évaluation plus large du risque commercial.",
+    "description": "Ces signaux contribuent à trois indicateurs clés de préparation:",
+    "indicators": [
+      {
+        "title": "Score de confiance opérationnelle",
+        "desc": "Une évaluation de la crédibilité organisationnelle et de la fiabilité opérationnelle dérivée de signaux de vérification, d'indicateurs de comportement commercial et de transparence des informations opérationnelles."
+      },
+      {
+        "title": "Préparation au financement commercial",
+        "desc": "Intelligence structurée conçue pour aider à déterminer si une relation commerciale pourrait satisfaire les types de critères couramment considérés par les fournisseurs de financement commercial."
+      },
+      {
+        "title": "Préparation à l'assurance crédit à l'exportation",
+        "desc": "Signaux conçus pour soutenir l'évaluation des risques associés à l'assurance crédit à l'exportation et à d'autres formes de couverture du risque commercial."
+      }
+    ],
+    "conclusion": "Ensemble, ces indicateurs fournissent une image plus claire de la crédibilité et du profil de risque des relations commerciales."
+  },
+  "riskSignals": {
+    "title": "Conçu pour détecter les",
+    "titleHighlight": "signaux de risque commercial élevé",
+    "intro": "Les environnements du commerce international peuvent impliquer des structures de l'actionnariat complexes, des incohérences dans la documentation et des irrégularités logistiques.",
+    "description1": "L'architecture de confiance de Forward Global Markets analyse les signaux associés au risque commercial élevé et met en évidence les modèles qui peuvent nécessiter une vérification supplémentaire.",
+    "description2": "Les exemples d'indicateurs qui pourraient être détectés sont:",
+    "indicators": [
+      "Exposition aux entités sanction imposées ou aux juridictions restrictics.",
+      "Structures de propriété d'entreprise complexes ou opaques",
+      "Incohérences dans la documentation commerciale",
+      "Prétentions logistiques ou d'entreposage irrégulières",
+      "Modèles commerciaux associés à un risque géopolitique élevé"
+    ],
+    "conclusion": "Ces signaux aident les participants à identifier les préoccupations potentielles avant la continuation des transactions."
+  },
+  "escrow": {
+    "title": "Exécution contractuelle soutenue par le",
+    "titleHighlight": "tiers tenu en dépôt",
+    "intro": "Forward Global Markets introduit des structures de transaction soutenues par le tiers tenu en dépôt conçues pour protéger les acheteurs et les fournisseurs pendant le commerce international.",
+    "description1": "Au lieu de compter sur des accords de paiement informels ou des transferts à risque élevé, les transactions peuvent être structurées autour d'étapes contractuelles clairement définies.",
+    "items": [
+      {
+        "title": "Exécution structurée",
+        "desc": "Les contrats définissent les obligations, les attentes de livraison et les déclencheurs de paiement."
+      },
+      {
+        "title": "Protection des paiements",
+        "desc": "Les fonds sont conservés jusqu'à ce que les conditions contractuelles soient satisfaites."
+      },
+      {
+        "title": "Assurance de l'exécution",
+        "desc": "La structure aide à aligner les incitations entre les partenaires commerciaux."
+      }
+    ]
+  },
+  "tradeFinance": {
+    "title": "Financement commercial et",
+    "titleHighlight": "partenaires d'assurance",
+    "subtitle": "Permettre l'accès aux partenaires de financement commercial et d'assurance",
+    "intro": "Forward Global Markets n'est pas une institution financière. Au lieu de cela, la plateforme crée un environnement de confiance structuré qui peut soutenir l'engagement avec les fournisseurs de financement commercial participants et les partenaires d'assurance commerciale.",
+    "description1": "En générant une intelligence de confiance structurée et des indicateurs de préparation, la plateforme permet aux institutions financières et aux assureurs d'examiner les relations commerciales dans un environnement de données plus transparent.",
+    "description2": "Cela aide les entreprises",
+    "description2Highlight": "à être mieux positionnées pour la considération du financement commercial et de l'assurance",
+    "description2End": "lors du fonctionnement au sein de du cadre de confiance de Forward Global Markets."
+  },
+  "tradeCorridor": {
+    "title": "Adhésion au",
+    "titleHighlight": "corridor commercial",
+    "subtitle": "Niveaux d'adhésion au corridor commercial",
+    "description1": "Forward Global Markets offre des niveaux de participation flexibles conçus pour soutenir les organisations à différents stades de l'activité commerciale internationale.",
+    "description2": "Les entreprises peuvent participer via l'accès au réseau ouvert ou se mettre à niveau pour une plus grande",
+    "description2Highlight": "visibilité, intelligence et soutien opérationnel.",
+    "description3": "Les commissions de transaction s'appliquent aux transactions effectuées à tous les niveaux d'adhésion."
+  },
+  "pricing": {
+    "title": "Forward",
+    "titleHighlight": "niveaux d'abonnement",
+    "description": "Choisissez le bon niveau d'accès et de vérification pour vos besoins commerciaux. Du l'entrée du marché basic à la sécurité de niveau entreprise.",
+    "freeAccess": {
+      "name": "Accès gratuit",
+      "subtitle": "Fonctionnalités commerciales essentielles",
+      "price": "$0",
+      "period": "/mois",
+      "features": [
+        "Accès commercial (liste et exploration)",
+        "Messagerie de base",
+        "Visibilité de recherche standard",
+        "Services de paiement tiers tenu en dépôt",
+        "Vérification des fournisseurs de base",
+        "Modèles de négociation standard"
+      ],
+      "button": "Demander l'accès"
+    },
+    "tradePlus": {
+      "name": "Trade+",
+      "subtitle": "Visibilité et outils améliorés",
+      "price": "$49",
+      "period": "/mois",
+      "features": [
+        "Tout dans l'accès gratuit, plus:",
+        "Visibilité de recherche boostée",
+        "Générateur de contrats de base",
+        "Mise en relation légère (correspondances de base)",
+        "Exposition standard aux infoletres",
+        "Audits et tests à chaque utilisation"
+      ],
+      "button": "Demander l'accès"
+    },
+    "tradePro": {
+      "name": "TradePro",
+      "subtitle": "Conformité avancée et mise en relation",
+      "price": "$199",
+      "period": "/mois",
+      "badge": "RECOMMANDÉ",
+      "features": [
+        "Tout dans Trade+, plus:",
+        "Visibilité en surbrillance premium",
+        "Support prioritaire",
+        "Mise en relation avancée (multi-acheteur)",
+        "Accès complet à la conformité",
+        "Outils multi-offres assistés par IA",
+        "Analyses des risques et performances"
+      ],
+      "button": "Demander l'accès"
+    },
+    "enterprise": {
+      "name": "Entreprise",
+      "subtitle": "TradeSecure",
+      "price": "$499",
+      "period": "/mois",
+      "features": [
+        "Tout en Pro, plus:",
+        "+ Visibilité en surbrillance premium",
+        "Ligne juridique (accès direct)",
+        "Introductions organisées pour entreprise",
+        "Support avancé des appels d'offres des entreprises",
+        "Rapports personnalisés + API",
+        "Gestionnaire de compte dédiée"
+      ],
+      "button": "Demander l'accès"
+    }
+  },
+  "forParticipants": {
+    "title": "Conçu pour les organisations impliquées dans le",
+    "titleHighlight": "commerce international",
+    "description": "Forward Global Markets relie les participants opérant sur les chaînes d'approvisionnement mondiaux.",
+    "subtitle": "Les participants typiques incluent :",
+    "types": [
+      "Exportateurs et fabricants",
+      "Importateurs et équipes d'approvisionnement",
+      "Négociants en matières premières",
+      "Courtiers commerciaux et intermédiaires",
+      "Fournisseurs de logistique et de chaîne d'approvisionnement",
+      "Institutions de financement commercial",
+      "Organisations commerciales gouvernementales"
+    ]
+  },
+  "trustInfrastructure": {
+    "title": "Une nouvelle couche de confiance pour le",
+    "titleHighlight": "commerce international",
+    "description1": "Les opportunités commerciales mondiales sont souvent limites non pas par l'offre ou la demande, mais par l'incertitude entre les contreparties.",
+    "description2": "Forward Global Markets introduit une infrastructure de confiance structurée conçue pour apporter de la transparence et de la responsabilité aux relations commerciales transfrontalières.",
+    "description3": "Grâce à une matrice de vérification propriétaire et à une architecture contractuelle structurée, la plateforme permet à nombreuses organisations d'évaluer les contreparties, de définir des obligations et d'exécuter les transactions dans un environnement d'exploitation plus fiable.",
+    "description4": "En transformant les signaux de confiance fragmentés en intelligence structurée, Forward Global Markets aide les entreprises à réduire l'incertitude lors de l'établissement de relations commerciales internationales.",
+    "description5": "La méthodologie de confiance est propriétaire."
+  },
+  "modal": {
+    "title": "Demander l'accès anticipé",
+    "subtitle": "Rejoignez le réseau fondateur du corridor commercial",
+    "successTitle": "Vous êtes sur la liste",
+    "successMessage": "Nous vous recontacterons bientôt avec les prochaines étapes.",
+    "close": "Fermer",
+    "name": "Nom",
+    "email": "E-mail",
+    "company": "Entreprise",
+    "country": "Pays",
+    "businessType": "Type d'entreprise",    "selectRole": "Sélectionner un rôle...",
+    "roles": [
+      "Exportateur",
+      "Importateur",
+      "Courtier",
+      "Prestataire Logistique",
+      "Institution Financière",
+      "Investisseur",
+      "Agence Gouvernementale du Commerce"
+    ],
+    "tradeSector": "Secteur Commercial Principal (Optionnel)",
+    "tradeSectorPlaceholder": "p.ex. Agriculture, Technologie",    "submit": "Demander l'accès",
+    "submitting": "Envoi en cours..."
+  },
+  "cta": {
+    "title": "Rejoignez Forward Global Markets",
+    "titleHighlight": "réseau d'accès anticipé",
+    "description1": "Forward Global Markets construit l'",
+    "description1Highlight": "infrastructure de confiance pour une nouvelle génération du commerce mondial.",
+    "description2": "Les entreprises qui se joignent pendant la phase de pré-lancement deviendront des",
+    "description2Highlight": "Membres fondateurs du réseau du corridor commercial",
+    "description2End": "bénéficiant d'une intégration prioritaire et d'un positionnement précoce au sein de l'écosystème de la plateforme.",
+    "secureEarlyAccess": "Sécuriser l'accès anticipé",
+    "limitedAccess": "La participation à l'accès anticipé est limitée lors de la phase de pré-lancement."
+  },
+  "footer": {
+    "forwardBrand": "forward",
+    "globalMarkets": "marchés mondiaux",
+    "description1": "L'infrastructure de confiance pour le commerce mondial",
+    "description2": "Connexion des organisations vérifiées à travers les corridors commerciaux internationaux.",
+    "resources": "Ressources",
+    "contact": "Contact",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "copyright": "© {year} Forward Global Markets. Tous les droits sont réservés."
+  },
+  "words": ["confiance", "vérité", "certitude", "fiabilité", "clarté"]
+}

@@ -1,0 +1,3 @@
+# Supabase
+.env.local
+.env.*.local
