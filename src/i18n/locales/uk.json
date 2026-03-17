@@ -3,7 +3,7 @@
     "forward": "forward",
     "globalMarkets": "глобальні ринки",
     "earlyTradeNetwork": "Рання торговельна мережа",
-    "trustAlgorithm": "Алгоритм довіри",
+    "trustAlgorithm": "Шар довіри",
     "howItWorks": "Як це працює",
     "escrow": "Депозит",
     "pricing": "Ціноутворення"
